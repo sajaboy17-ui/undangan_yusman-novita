@@ -1,0 +1,147 @@
+<div id="modal-pengaturan" class="modal-pengaturan" role="dialog" aria-modal="true" aria-labelledby="judul-modal-pengaturan">
+  <div class="modal-kotak">
+    <div class="modal-header">
+      <h3 id="judul-modal-pengaturan">Pengaturan Musik &amp; Undangan</h3>
+      <button type="button" id="btn-tutup-pengaturan" class="btn-tutup" aria-label="Tutup">&times;</button>
+    </div>
+
+    <div class="modal-tabs" role="tablist">
+      <button type="button" class="tab-btn aktif" data-tab="tab-huruf-kotak">Huruf &amp; Kotak</button>
+      <button type="button" class="tab-btn" data-tab="tab-foto">Foto</button>
+      <button type="button" class="tab-btn" data-tab="tab-musik">Musik</button>
+      <button type="button" class="tab-btn" data-tab="tab-teks-ekspor">Teks &amp; Ekspor</button>
+    </div>
+
+    <div class="modal-body">
+      <div id="tab-huruf-kotak" class="tab-konten aktif">
+        <div class="grup-form">
+          <label for="pilih-teks-target">Pilih Teks / Tulisan</label>
+          <select id="pilih-teks-target"></select>
+        </div>
+        <div class="grup-form">
+          <label for="input-isi-teks">Isi Teks Terpilih</label>
+          <textarea id="input-isi-teks" rows="2" placeholder="Ketik perubahan teks di sini..."></textarea>
+        </div>
+        <div class="grid-dua-kolom">
+          <div class="grup-form">
+            <label for="pilih-jenis-huruf">Jenis Huruf (Font)</label>
+            <select id="pilih-jenis-huruf">
+              <option value="'Plus Jakarta Sans', sans-serif">Plus Jakarta Sans</option>
+              <option value="'Cormorant Garamond', serif">Cormorant Garamond</option>
+              <option value="'Cinzel', serif">Cinzel</option>
+              <option value="Georgia, serif">Georgia</option>
+              <option value="Arial, sans-serif">Arial</option>
+            </select>
+          </div>
+          <div class="grup-form">
+            <label for="slider-ukuran-huruf">Ukuran Huruf: <span id="label-ukuran-huruf">16px</span></label>
+            <input type="range" id="slider-ukuran-huruf" min="11" max="56" value="16" />
+          </div>
+        </div>
+        <div class="baris-aksi-kecil">
+          <button type="button" id="btn-toggle-bold" class="btn-mini"><strong>B</strong> Bold</button>
+          <button type="button" id="btn-toggle-italic" class="btn-mini"><em>I</em> Italic</button>
+          <button type="button" id="btn-align-left" class="btn-mini">Kiri</button>
+          <button type="button" id="btn-align-center" class="btn-mini">Tengah</button>
+          <button type="button" id="btn-align-right" class="btn-mini">Kanan</button>
+        </div>
+        <hr class="pemisah-tipis" />
+        <div class="grup-form">
+          <label for="pilih-kotak-target">Pilih Kotak Secara Cepat</label>
+          <select id="pilih-kotak-target"></select>
+        </div>
+        <div class="grid-dua-kolom">
+          <div class="grup-form">
+            <label for="slider-lebar-kotak">Lebar Kotak (%): <span id="label-lebar-kotak">100%</span></label>
+            <div class="baris-aksi-kecil">
+              <button type="button" id="btn-lebar-kurang" class="btn-mini">L-</button>
+              <input type="range" id="slider-lebar-kotak" min="40" max="100" value="100" />
+              <button type="button" id="btn-lebar-tambah" class="btn-mini">L+</button>
+            </div>
+          </div>
+          <div class="grup-form">
+            <label for="slider-ruang-kotak">Ruang Dalam Kotak (px): <span id="label-ruang-kotak">20px</span></label>
+            <div class="baris-aksi-kecil">
+              <button type="button" id="btn-ruang-kurang" class="btn-mini">P-</button>
+              <input type="range" id="slider-ruang-kotak" min="6" max="56" value="20" />
+              <button type="button" id="btn-ruang-tambah" class="btn-mini">P+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-foto" class="tab-konten">
+        <div class="grup-form">
+          <label for="upload-foto-pria">Foto Mempelai Pria (Yusman)</label>
+          <input type="file" id="upload-foto-pria" accept="image/*" />
+        </div>
+        <div class="grup-form">
+          <label for="upload-foto-wanita">Foto Mempelai Wanita (Novita)</label>
+          <input type="file" id="upload-foto-wanita" accept="image/*" />
+        </div>
+        <div class="grup-form">
+          <label for="upload-galeri-multi">Tambah / Ganti Foto Galeri (Bisa Pilih Banyak)</label>
+          <input type="file" id="upload-galeri-multi" accept="image/*" multiple />
+        </div>
+      </div>
+
+      <div id="tab-musik" class="tab-konten">
+        <div class="baris-aksi-kecil">
+          <button type="button" id="btn-modal-putar-musik" class="btn-utama">Putar / Jeda Musik</button>
+        </div>
+        <div class="grup-form">
+          <label for="slider-volume-musik">Volume Musik: <span id="label-volume-musik">70%</span></label>
+          <input type="range" id="slider-volume-musik" min="0" max="100" value="70" />
+        </div>
+        <div class="grup-form">
+          <label for="upload-file-audio">Pilih File Audio (MP3)</label>
+          <input type="file" id="upload-file-audio" accept="audio/*" />
+        </div>
+        <div class="grup-form">
+          <label for="input-url-musik">URL File Audio / Path Lokal</label>
+          <input type="text" id="input-url-musik" placeholder="assets/audio/backsound.mp3" />
+        </div>
+        <div class="grup-form">
+          <label for="input-nama-tamu-link">Generator Tautan Tamu Khusus (?to=)</label>
+          <div class="baris-aksi-kecil">
+            <input type="text" id="input-nama-tamu-link" placeholder="Contoh: Keluarga Pak Rahmat" />
+            <button type="button" id="btn-salin-link-tamu" class="btn-sekunder">Salin Link</button>
+          </div>
+          <small id="preview-link-tamu" class="catatan-kecil"></small>
+        </div>
+      </div>
+
+      <div id="tab-teks-ekspor" class="tab-konten">
+        <div class="grup-form">
+          <label for="input-tanggal-target">Tanggal &amp; Jam Hitung Mundur</label>
+          <input type="datetime-local" id="input-tanggal-target" value="2026-12-12T08:00" />
+        </div>
+        <div class="grup-form">
+          <label for="input-maps-1">Link Google Maps — Acara 1</label>
+          <input type="url" id="input-maps-1" placeholder="https://maps.google.com/?q=..." />
+        </div>
+        <div class="grup-form">
+          <label for="input-maps-2">Link Google Maps — Acara 2</label>
+          <input type="url" id="input-maps-2" placeholder="https://maps.google.com/?q=..." />
+        </div>
+        <div class="grup-form">
+          <label for="input-maps-3">Link Google Maps — Acara 3</label>
+          <input type="url" id="input-maps-3" placeholder="https://maps.google.com/?q=..." />
+        </div>
+        <div class="baris-aksi-kecil">
+          <button type="button" id="btn-simpan-tab-ekspor" class="btn-utama">Simpan Perubahan</button>
+          <button type="button" id="btn-unduh-html" class="btn-sekunder">Unduh File HTML (index.html)</button>
+          <button type="button" id="btn-reset-semua" class="btn-bahaya">Reset Bawaan</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <span id="status-simpan" class="status-simpan" aria-live="polite"></span>
+      <div class="baris-aksi-kecil">
+        <button type="button" id="btn-keluar-mode-edit" class="btn-bahaya">Kunci Mode Edit</button>
+        <button type="button" id="btn-simpan-utama" class="btn-utama">Simpan Perubahan</button>
+      </div>
+    </div>
+  </div>
+</div>
