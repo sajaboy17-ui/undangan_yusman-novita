@@ -1,0 +1,91 @@
+<main id="isi-undangan" class="isi-undangan tersembunyi">
+  <header class="bagian-blok bagian-hero" data-editable="blok_pembuka" data-box="true">
+    <p class="label-kecil" data-editable="label_pembuka">UNDANGAN PERNIKAHAN</p>
+    <h2 class="nama-pasangan-besar" data-editable="judul_pasangan">Yusman &amp; Novita</h2>
+    <p class="tanggal-acara-header" data-editable="tanggal_header">12 Desember 2026 • Mamasa</p>
+    <p class="kutipan-ayat" data-editable="ayat_firman">
+      “Demikianlah mereka bukan lagi dua, melainkan satu. Karena itu, apa yang telah dipersatukan Allah, tidak boleh diceraikan manusia.” — Matius 19:6
+    </p>
+    <p class="teks-pengantar" data-editable="teks_pengantar">
+      Dengan memohon rahmat dan kasih karunia Tuhan Yang Maha Esa serta restu keluarga besar dalam ikatan adat Mamasa, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan mendoakan hari bahagia pernikahan kami.
+    </p>
+  </header>
+
+  <section class="bagian-blok" aria-labelledby="heading-mempelai" data-editable="blok_mempelai" data-box="true">
+    <p class="label-kecil" data-editable="label_mempelai">MEMPELAI BERBAHAGIA</p>
+    <h3 id="heading-mempelai" class="judul-bagian" data-editable="judul_mempelai">Calon Pengantin</h3>
+    <div class="grid-mempelai">
+      <article class="kartu-mempelai" data-editable="kartu_pria" data-box="true">
+        <div class="bingkai-foto">
+          <img id="foto-pria" src="assets/images/mempelai-pria.jpg" alt="Foto Yusman" />
+        </div>
+        <h4 class="nama-lengkap-mempelai" data-editable="nama_pria">Yusman</h4>
+        <p class="ket-orangtua" data-editable="ortu_pria">Putra dari Keluarga Besar Mempelai Pria</p>
+        <p class="asal-mempelai" data-editable="asal_pria">Mamasa, Sulawesi Barat</p>
+      </article>
+
+      <article class="kartu-mempelai" data-editable="kartu_wanita" data-box="true">
+        <div class="bingkai-foto">
+          <img id="foto-wanita" src="assets/images/mempelai-wanita.jpg" alt="Foto Novita" />
+        </div>
+        <h4 class="nama-lengkap-mempelai" data-editable="nama_wanita">Novita</h4>
+        <p class="ket-orangtua" data-editable="ortu_wanita">Putri dari Keluarga Besar Mempelai Wanita</p>
+        <p class="asal-mempelai" data-editable="asal_wanita">Mamasa, Sulawesi Barat</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="bagian-blok bagian-countdown" data-editable="blok_countdown" data-box="true">
+    <p class="label-kecil" data-editable="label_countdown">MENUJU HARI BAHAGIA</p>
+    <h3 id="heading-countdown" class="judul-bagian" data-editable="judul_countdown">12 Desember 2026</h3>
+    <div class="grid-countdown" id="countdown-box">
+      <div class="kotak-waktu"><span id="cd-hari">00</span><small>Hari</small></div>
+      <div class="kotak-waktu"><span id="cd-jam">00</span><small>Jam</small></div>
+      <div class="kotak-waktu"><span id="cd-menit">00</span><small>Menit</small></div>
+      <div class="kotak-waktu"><span id="cd-detik">00</span><small>Detik</small></div>
+    </div>
+  </section>
+
+  <section class="bagian-blok" aria-labelledby="heading-acara" data-editable="blok_acara" data-box="true">
+    <p class="label-kecil" data-editable="label_acara">SUSUNAN RANGKAIAN</p>
+    <h3 id="heading-acara" class="judul-bagian" data-editable="judul_acara">Rangkaian Acara</h3>
+    <div id="grid-acara" class="grid-acara"></div>
+  </section>
+
+  <section class="bagian-blok" aria-labelledby="heading-galeri" data-editable="blok_galeri" data-box="true">
+    <p class="label-kecil" data-editable="label_galeri">POTRET KENANGAN</p>
+    <h3 id="heading-galeri" class="judul-bagian" data-editable="judul_galeri">Galeri Foto</h3>
+    <div id="galeri-grid" class="grid-galeri"></div>
+  </section>
+
+  <section class="bagian-blok" aria-labelledby="heading-rekening" data-editable="blok_rekening" data-box="true">
+    <p class="label-kecil" data-editable="label_rekening">TANDA KASIH</p>
+    <h3 id="heading-rekening" class="judul-bagian" data-editable="judul_rekening">Rekening Mempelai</h3>
+    <div class="kartu-rekening" data-editable="kotak_rekening" data-box="true">
+      <p class="nama-bank" data-editable="nama_bank">Bank BRI / Mandiri</p>
+      <p id="no-rekening-tampil" class="no-rekening" data-editable="no_rekening">0000-0000-0000-000</p>
+      <p class="atas-nama" data-editable="atas_nama">a.n. Yusman</p>
+      <button type="button" id="btn-salin-rek" class="btn-sekunder">Salin Nomor Rekening</button>
+    </div>
+  </section>
+
+  <section class="bagian-blok" aria-labelledby="heading-ucapan" data-editable="blok_ucapan" data-box="true">
+    <p class="label-kecil" data-editable="label_ucapan">HARAPAN &amp; DOA</p>
+    <h3 id="heading-ucapan" class="judul-bagian" data-editable="judul_ucapan">Doa &amp; Ucapan Restu</h3>
+    <form id="form-ucapan" class="form-ucapan">
+      <input type="text" id="input-nama-ucapan" placeholder="Nama Anda" required />
+      <select id="input-kehadiran-ucapan">
+        <option value="Hadir">Pasti Hadir</option>
+        <option value="Masih Menyesuaikan">Masih Menyesuaikan</option>
+        <option value="Berhalangan Hadir">Mendoakan dari Jauh</option>
+      </select>
+      <textarea id="input-pesan-ucapan" rows="3" placeholder="Tuliskan doa dan ucapan restu untuk Yusman &amp; Novita..." required></textarea>
+      <button type="submit" class="btn-utama">Kirim Ucapan</button>
+    </form>
+    <div id="daftar-ucapan" class="daftar-ucapan"></div>
+  </section>
+
+  <footer class="footer-undangan" data-editable="footer_teks">
+    <p data-editable="teks_footer">Yusman &amp; Novita • 12 Desember 2026 • Petamba Kasarapuan Mamasa</p>
+  </footer>
+</main>
